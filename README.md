@@ -6,3 +6,5 @@
 <img width="2048" height="1674" alt="Без названия33_20261217220349" src="https://github.com/user-attachments/assets/374d3992-fb32-48b9-9c23-c3f6af5d9762" />
 this art is mine
 
+<p align="center"> I’m not a violent dog, I dont know why I bite..
+
